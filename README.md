@@ -5,6 +5,7 @@
 ## Notes
 
 - [docker-minecraft-server docs](https://docker-minecraft-server.readthedocs.io/en/latest)
+- If on Windows OS, I would recommend installing [git bash](https://git-scm.com/install/windows) and using that terminal to run these commands
 - Server files are stored in local `data/` directory
 - If `.env` `PORT` differs from 25565, use that port in firewall, router, and player instructions
 - Firewall and router steps are only needed for other players to connect
@@ -18,9 +19,17 @@
 
 > First time only
 
-1. Download this source code either Github website -> Code -> Download zip -> extract that zip to a local directory OR with command `git clone https://github.com/mstill3/minecraft-server.git`
+1. Clone this repository locally:
+
+    ``bash
+    git clone https://github.com/mstill3/minecraft-server.git
+    ```
 
 1. Inside a terminal, traverse to this repository directory on your local computer
+
+    ```bash
+    cd minecraft-server/
+    ```
 
 1. Copy the `.env.example` file into a new `.env` file:
 
