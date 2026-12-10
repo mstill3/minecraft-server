@@ -10,7 +10,9 @@ services:
       - "${PORT:-25565}:25565/tcp"
     environment:
       # https://docker-minecraft-server.readthedocs.io/en/latest/variables
-      EULA: "true"
+      EULA: "TRUE"
+      ENABLE_RCON: "true"
+      RCON_PASSWORD: "${RCON_PASSWORD:?Set it in .env}"
       MOD_PLATFORM: ${MOD_PLATFORM:-AUTO_CURSEFORGE}
       CF_SLUG: ${CF_SLUG:-all-the-mods-10}
       SERVER_PORT: 25565

@@ -1,9 +1,15 @@
-# Minecraft Server Setup
+# Minecraft Server setup
 
+> Dockerized minecraft server
+
+```bash
 cp .env.example .env
+```
+
+Required to set `RCON_PASSWORD` in `.env` file
 
 Make sure Docker Desktop has enough RAM available for the 8G container.
-You can validate it with 
+You can validate it with:
 
 ```bash
 docker compose config
@@ -46,4 +52,11 @@ docker logs minecraft-server -f
   3. Login into network router (typically accessible from http://192.168.0.1)
   4. Create a port-forward rule to connect port 25565 TCP to point at the server PC’s local/private IP address
 
-View data in local `./data/` directory
+View data in local `data/` directory
+
+## Run Mincraft Server commands
+
+```bash
+docker exec -i minecraft-server rcon-cli list
+docker exec -i minecraft-server rcon-cli "say Hello"
+```
