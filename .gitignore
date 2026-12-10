@@ -1,4 +1,5 @@
 .env
 
-/minecraft-server-data/*
-!/minecraft-server-data/.gitkeep
+!/data/
+/data/*
+!/data/.gitkeep

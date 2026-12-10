@@ -46,4 +46,4 @@ docker logs minecraft-server -f
   3. Login into network router (typically accessible from http://192.168.0.1)
   4. Create a port-forward rule to connect port 25565 TCP to point at the server PC’s local/private IP address
 
-View data in local `./minecraft-server-data/` directory
+View data in local `./data/` directory

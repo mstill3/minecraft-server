@@ -18,7 +18,7 @@ services:
       LOG_LEVEL: ${LOG_LEVEL:-info}
       TZ: ${TZ:-UTC}
     volumes:
-      - ./minecraft-server-data:/data
+      - ./data:/data
     security_opt:
       - no-new-privileges=true
     pull_policy: always
