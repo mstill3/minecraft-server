@@ -20,18 +20,18 @@
 
 1. Create a local `.env` file from template:
 
-  ```bash
-  cp .env.example .env
-  ```
+    ```bash
+    cp .env.example .env
+    ```
 
 1. Set the remaining `.env` values as desired
-   1. Required to set `RCON_PASSWORD` in `.env` file
+    1. Required to set `RCON_PASSWORD` in `.env` file
 
 1. Allow port through firewall
-   1. Allow inbound TCP traffic on port `25565` through the PC’s firewall
+    1. Allow inbound TCP traffic on port `25565` through the PC’s firewall
 
 1. Port forward on router **(for remote players to access)**
-   1. Forward TCP port `25565` on the router to the server PC’s **private** IP and port `25565`
+    1. Forward TCP port `25565` on the router to the server PC’s **private** IP and port `25565`
 
 ## Running Server
 
@@ -43,11 +43,11 @@ docker compose up -d
 
 ### Watch start up
 
-First launch may take a while
+> First launch may take a while
 
-  ```bash
-  docker logs minecraft-server -f
-  ```
+```bash
+docker logs minecraft-server -f
+```
 
 ## Connect to Server
 
@@ -58,7 +58,7 @@ First launch may take a while
 1. Within CurseForge, Under Browse, search for [All the Mods 10](https://www.curseforge.com/minecraft/minecraft-mods/all-the-mods-10), install it, and launch
 
 1. Within Minecraft, choose **Multiplayer -> Add Server**
-   1. If Minecraft is being run on same PC as server, enter `localhost:25565`
+    1. If Minecraft is being run on same PC as server, enter `localhost:25565`
 
 1. LAN players (on same network)
     1. Use the server PC’s **private** IP with port (for example, `192.168.1.20:25565`)
