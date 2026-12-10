@@ -5,7 +5,7 @@
 ## Notes
 
 - [docker-minecraft-server docs](https://docker-minecraft-server.readthedocs.io/en/latest)
-- If on Windows OS, I would recommend installing [git bash](https://git-scm.com/install/windows) and using that terminal to run these commands
+- On Windows OS, I would highly recommend installing [git bash](https://git-scm.com/install/windows) and using that terminal to run these commands
 - Server files are stored in local `data/` directory
 - If `.env` `PORT` differs from 25565, use that port in firewall, router, and player instructions
 - Firewall and router steps are only needed for other players to connect
@@ -21,7 +21,7 @@
 
 1. Clone this repository locally:
 
-    ``bash
+    ```bash
     git clone https://github.com/mstill3/minecraft-server.git
     ```
 
