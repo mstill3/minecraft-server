@@ -6,7 +6,7 @@
 
 - [docker-minecraft-server docs](https://docker-minecraft-server.readthedocs.io/en/latest)
 - Server files are stored in local `data/` directory
-- If `PORT` differs from 25565, use that port in firewall, router, and player instructions
+- If `.env` `PORT` differs from 25565, use that port in firewall, router, and player instructions
 - Firewall and router steps are only needed for other players to connect
 - Router forwarding should target the server PC’s **private** IP and the published host port
 
@@ -18,14 +18,18 @@
 
 > First time only
 
-1. Create a local `.env` file from template:
+1. Download this source code either Github website -> Code -> Download zip -> extract that zip to a local directory OR with command `git clone https://github.com/mstill3/minecraft-server.git`
+
+1. Inside a terminal, traverse to this repository directory on your local computer
+
+1. Copy the `.env.example` file into a new `.env` file:
 
     ```bash
     cp .env.example .env
     ```
 
 1. Set the remaining `.env` values as desired
-    1. Required to set `RCON_PASSWORD` in `.env` file
+    1. Required to set `RCON_PASSWORD` in `.env` file to whatever you want
 
 1. Allow port through firewall
     1. Allow inbound TCP traffic on port `25565` through the PC’s firewall
